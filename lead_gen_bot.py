@@ -11,7 +11,7 @@ import sys
 
 import requests
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "key"
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL = "qwen/qwen3.6-plus:free"
 
